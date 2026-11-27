@@ -4,3 +4,10 @@ eval_data/
 __pycache__/
 snapshot_*.jpg
 samples/clip.mp4
+samples/wallet_crop.jpg
+samples/mouse_crop.jpg
+memory/
+models/*.onnx
+models/*.json
+models/*.csv
+models/imagenet_classes.txt
