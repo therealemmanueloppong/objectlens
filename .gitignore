@@ -1,0 +1,6 @@
+.venv/
+models/*.onnx
+eval_data/
+__pycache__/
+snapshot_*.jpg
+samples/clip.mp4
